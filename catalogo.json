@@ -1,0 +1,209 @@
+{
+  "site": {
+    "yt": {
+      "on": 0,
+      "src": "https://youtu.be/iR2LyVq8VYI?si=twmCjppgwsrX5t5N",
+      "t": "Rádio HB",
+      "q": "360",
+      "m": "v"
+    },
+    "vv": {
+      "on": 1,
+      "auto": 1,
+      "s": 10
+    },
+    "ht": "Ofertas RAIZ",
+    "hs": "",
+    "name": "BRUTE_MAN shop",
+    "bio": "A LOJA DO BRUTO E DA BRUTA.",
+    "wa": "38992476634",
+    "cat": "https://collshp.com/homem_bruto?view=storefront",
+    "soc": {
+      "instagram": "",
+      "tiktok": "",
+      "youtube": "",
+      "facebook": "",
+      "kwai": "",
+      "telegram": "",
+      "x": "",
+      "canal": ""
+    }
+  },
+  "theme": {
+    "lay": 2,
+    "cp": 0.45,
+    "hbtn": 0,
+    "ac": "#ff4fa3",
+    "aa": 0.26,
+    "rain": "#ff4fd8",
+    "mxo": 0.65,
+    "mxm": 0,
+    "mxd": 10,
+    "bno": 0.51,
+    "acc": 0,
+    "bhp": 10.5469314079422,
+    "bw": 100,
+    "bpy": 52.4819494584838,
+    "lw": 28.9512635379061,
+    "lo": 0.47,
+    "anim": "none",
+    "neon": "#ff4fa3",
+    "banner": "",
+    "logo": "./midia/1795747835555-5d48d898.png",
+    "hf": 1,
+    "hbg": "",
+    "hbo": 0.73,
+    "hpy": 65.9203980099503,
+    "hp": 0,
+    "hfs": 0.43,
+    "hw": 100,
+    "ho": 0.56,
+    "hsub": 0,
+    "anim2": "none",
+    "bl": [
+      {
+        "s": "def:4",
+        "a": ""
+      }
+    ],
+    "bi": 0,
+    "brt": 13,
+    "blInit": 1
+  },
+  "products": [
+    {
+      "id": "p1795574240575",
+      "cod": "HB-003",
+      "tipo": "shopee",
+      "n": "Fone De Ouvido Para Capacete Sem Fio Bluetooth Rgb",
+      "p": 40.99,
+      "o": 44.96,
+      "l": "https://s.shopee.com.br/6q2PwBxBKd",
+      "c": "ELETRÔNICOS",
+      "bd": "Indicado",
+      "sd": "",
+      "st": 1,
+      "clk": 0,
+      "ts": 1795574240575,
+      "b": "Áudio cristalino com cancelamento de ruído inteligente\nCertificação IPX7 à prova d'água e suor para qualquer clima\nBateria de longa duração com até 48 horas de uso contínuo\nConexão Bluetooth estável com alcance de até 20 metros\nInstalação rápida e simples em qualquer modelo de capacete",
+      "f": "Categoria: Shopee Acessórios para Veículos Acessórios para Motocicletas Intercomunicadores\nEnvio de: São Paulo",
+      "rt": "4.78 (11048)",
+      "px": "",
+      "fr": "Frete grátis · Receba até 27/nov",
+      "pub": 1,
+      "media": [
+        {
+          "t": "img",
+          "src": "./midia/1795574239666-c4fc8c8b.jpg",
+          "au": "./midia/1795923225162-02563e14.wav",
+          "leg": "Conforto garantido com espumas macias e encaixe firme no capacete."
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795574239606-b01821ef.jpg",
+          "leg": "Controle total na ponta dos dedos para volume, chamadas e músicas."
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795574239551-c6421454.jpg",
+          "leg": "Resistência IPX7 e bateria de longa duração para encarar qualquer clima."
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795574239418-ec77d1ba.jpg",
+          "au": "./midia/1795578641177-c9e72fd7.wav",
+          "leg": "Fone Bluetooth RGB, é robusto, vem com botões práticos, para o dia a dia na estrada, e em qualquer lugar!"
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795574239455-2ea15d18.jpg",
+          "leg": "Instalação descomplicada que se adapta perfeitamente a qualquer capacete."
+        }
+      ],
+      "msg": "Fala, piloto! Quer curtir uma somzeira e atender ligações na pilotagem sem enrolação? O Fone De Ouvido Para Capacete Sem Fio Bluetooth Rgb tá com preço de ocasião na Homem_Bruto! De R$ 44,96 por APENAS R$ 40,99 e ainda com Frete Grátis! À prova d'água IPX7, bateria monstra e som cristalino. Garanta o seu agora mesmo: https://s.shopee.com.br/6q2PwBxBKd"
+    },
+    {
+      "id": "p1795136576938",
+      "cod": "HB-003",
+      "tipo": "shopee",
+      "n": "Faca Oriental e de Alta Performance com Detalhes de Dragão Ideal para Churrascos Aventuras Outdoor e Cozinha",
+      "p": 8.74,
+      "o": 17.49,
+      "l": "https://s.shopee.com.br/7puqkTDsqi",
+      "c": "USADOS",
+      "bd": "Usado",
+      "sd": "5mil+",
+      "st": 1,
+      "clk": 0,
+      "ts": 1795136576938,
+      "b": "Lâmina em aço inoxidável afiada e resistente à ferrugem\nDesign oriental bruto com detalhes gravados de dragão\nVersatilidade real: encara carne com osso, legumes e churrasco pesado\nPegada anatômica firme que não escorrega da mão no corte\nMais de 5 mil unidades vendidas com nota 4.82 de avaliação\nCusto-benefício ridículo: ferramenta bruta por menos de 9 reais",
+      "f": "Categoria: Shopee Casa e Construção Artigos de Cozinha Facas e Tesouras de Cozinha\nEstoque: Estoque disponível\nEnvio de: São Paulo",
+      "rt": "4.82 (2736)",
+      "px": "",
+      "fr": "Frete grátis · Enviado De",
+      "pub": 1,
+      "media": [
+        {
+          "t": "img",
+          "src": "./midia/1795136573993-1b170887.jpg"
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795136574223-f602fb5f.jpg"
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795136574451-45fea68d.jpg"
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795136574720-51c119d4.jpg"
+        },
+        {
+          "t": "img",
+          "src": "./midia/1795136574920-6a68a222.jpg"
+        }
+      ],
+      "msg": "🥩 CHURRASCO E COZINHA SEM FRESCURA POR MENOS DE R$ 9\n\nChega de sofrer com faca cega na hora de cortar a carne. Essa faca oriental de 16cm tem lâmina de aço inox com detalhe bruto de dragão e corta que nem navalha.\n\nServe pro churrasco do fim de semana, lida pesada na cozinha ou tralha de camping.\n\n⭐ Nota 4.82 (mais de 2.700 avaliações)\n📦 Estoque nacional com envio rápido de São Paulo\n\n❌ De: R$ 17,49\n🔥 Por apenas: R$ 8,74 (com opção de frete grátis)\n\nClica aqui antes que acabe o estoque desse lote:\n👉 https://s.shopee.com.br/7puqkTDsqi"
+    },
+    {
+      "id": "p1794983082062",
+      "tipo": "comum",
+      "n": "BICICLETA GIRL BIKE PINK",
+      "p": 550,
+      "o": 600,
+      "l": "",
+      "c": "USADOS",
+      "bd": "Seminovo",
+      "sd": "ÓTIMO ESTADO",
+      "st": 1,
+      "clk": 0,
+      "ts": 1794983082062,
+      "b": "BICICLETA NOVA",
+      "f": "MUITO NOVA",
+      "rt": "",
+      "px": "",
+      "fr": "",
+      "pub": 1,
+      "media": [
+        {
+          "t": "img",
+          "src": "./midia/1794983372479-313192bf.jpg"
+        },
+        {
+          "t": "img",
+          "src": "./midia/1794983372538-e7d9a49a.jpg"
+        },
+        {
+          "t": "img",
+          "src": "./midia/1794983372570-7c79b09c.jpg"
+        },
+        {
+          "t": "vid",
+          "src": "./midia/1794983558944-4ec5b97d.mp4"
+        }
+      ],
+      "msg": "🔥 ACHADO RAIZ 🔥\n\nBICICLETA GIRL BIKE PINK\n\n💰 Por apenas R$ 550,00 (era R$ 600,00, -8%)\n⭐ ÓTIMO ESTADO vendidos\n\n✅ BICICLETA NOVA\n\n🛒 Compre aqui: http://localhost:3000/?id=528a952b-41e7-4d0c-9f63-5db974764ee6&vscodeBrowserReqId=1794980991070#/p/p1794983082062\n\n#INFANTILMENINAS #Shopee #achadinhos #HomemBruto"
+    }
+  ]
+}
